@@ -70,8 +70,61 @@ section h3 {
   color: #0066cc;
 }
 
-.activity-card p {
+..activity-card p {
   margin-bottom: 8px;
+}
+
+.participants {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px dashed #ddd;
+}
+
+.participants p {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.participants ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.participants li {
+  margin-bottom: 4px;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-participant {
+  background: transparent;
+  border: 1px solid #c62828;
+  color: #c62828;
+  border-radius: 50%;
+  width: 1.8rem;
+  height: 1.8rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.remove-participant:hover {
+  background: #c62828;
+  color: #fff;
+}
+
+.no-participants {
+  color: #555;
+  margin: 0;
+  font-style: italic;
 }
 
 .form-group {
